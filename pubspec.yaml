@@ -27,8 +27,6 @@ dependencies:
   google_maps_flutter: ^2.9.0
   emoji_picker_flutter: ^4.3.0
 
-  
-
 flutter_icons:
   android: true
   ios: false

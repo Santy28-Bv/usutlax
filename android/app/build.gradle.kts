@@ -11,7 +11,7 @@ plugins {
 android {
     namespace = "com.example.usutlax"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion = "27.0.12077973"  // <- solo esto cambió
+    ndkVersion = "29.0.13113456"  // <- solo esto cambió
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
